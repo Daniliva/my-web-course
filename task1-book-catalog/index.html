@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Library - Book Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>My Library</h1>
+    <p class="favorites-info">Favorites: <span id="favoritesCount">0</span></p>
+  </header>
+
+  <section class="filters">
+    <input type="text" id="searchInput" class="filter-item" placeholder="Search by title or author">
+
+    <select id="genreSelect" class="filter-item">
+      <option value="all">All genres</option>
+      <option value="fantasy">Fantasy</option>
+      <option value="scifi">Science Fiction</option>
+      <option value="classic">Classic</option>
+      <option value="detective">Detective</option>
+      <option value="nonfiction">Non-fiction</option>
+    </select>
+
+    <select id="sortSelect" class="filter-item">
+      <option value="title">Title (A-Z)</option>
+      <option value="year-desc">Year (newest)</option>
+      <option value="year-asc">Year (oldest)</option>
+      <option value="rating">Rating</option>
+    </select>
+
+    <label class="filter-item">
+      <input type="checkbox" id="favoritesOnly">
+      Favorites only
+    </label>
+  </section>
+
+  <main class="catalog">
+    <p>Found: <span id="resultCount">0</span> books</p>
+
+    <div class="catalog-grid" id="catalogGrid">
+      <!-- book cards are added by script.js -->
+    </div>
+
+    <p id="emptyMessage" style="display:none;">
+      No books found.
+      <button id="resetBtn">Reset filters</button>
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p>© My Library, educational project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
